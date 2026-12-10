@@ -1,0 +1,10 @@
+{
+  "agencia": {
+    "nombre": "Agencia Demo Analytics",
+    "email_responsable": "responsable@ejemplo-agencia.invalid",
+    "remitente": "informes@ejemplo-agencia.invalid"
+  },
+  "modo_entrega": "revision",
+  "modelo": "gpt-4o-mini",
+  "max_tokens": 2500
+}

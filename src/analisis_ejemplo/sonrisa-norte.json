@@ -1,0 +1,52 @@
+{
+  "titular": "Noviembre cierra con 164 solicitudes de cita, el mejor mes del semestre",
+  "resumen_ejecutivo": "En noviembre la clínica recibió 164 solicitudes de cita, un 16,3 % más que en octubre y por encima del objetivo mensual de 150. El tráfico web creció un 10,1 % hasta las 8.420 sesiones y la conversión subió hasta el 1,95 %. La inversión publicitaria apenas aumentó (+3,1 %, hasta 2.350 €), por lo que el coste por solicitud bajó un 11,4 % y se situó en 14,33 €. Las citas confirmadas llegaron a 98, un 24,1 % más. La búsqueda orgánica (35,4 %) y Google Ads (37,2 %) concentran la mayor parte de las solicitudes.",
+  "hallazgos": [
+    {
+      "titulo": "Récord del semestre en solicitudes de cita",
+      "detalle": "Las 164 solicitudes de noviembre superan las 141 de octubre (+16,3 %) y el objetivo mensual de 150. Es el valor más alto de los últimos seis meses.",
+      "tipo": "positivo",
+      "metrica": "Solicitudes de cita"
+    },
+    {
+      "titulo": "Cada solicitud cuesta menos",
+      "detalle": "El coste por solicitud baja de 16,17 € a 14,33 € (−11,4 %) porque la inversión crece solo un 3,1 % mientras las solicitudes crecen un 16,3 %.",
+      "tipo": "positivo",
+      "metrica": "Coste por solicitud"
+    },
+    {
+      "titulo": "Más solicitudes se traducen en más citas",
+      "detalle": "Las citas confirmadas suben de 79 a 98 (+24,1 %), más que las solicitudes, lo que sugiere que la calidad de los contactos se mantiene.",
+      "tipo": "positivo",
+      "metrica": "Citas confirmadas"
+    },
+    {
+      "titulo": "La conversión mejora, pero poco",
+      "detalle": "La tasa de conversión pasa del 1,84 % al 1,95 % (+0,11 p. p.). El aumento de solicitudes se debe sobre todo al mayor tráfico (+10,1 %); la mejora de la página aporta menos.",
+      "tipo": "neutro",
+      "metrica": "Tasa de conversión"
+    }
+  ],
+  "recomendaciones": [
+    {
+      "accion": "Mantener Google Ads activo durante diciembre",
+      "motivo": "Es el canal de pago con más solicitudes (61) y la campaña de revisión gratuita ha coincidido con el mejor mes del semestre; conviene confirmar con los datos de la campaña que el efecto se debe a ella.",
+      "prioridad": "alta",
+      "plazo": "esta semana"
+    },
+    {
+      "accion": "Probar una variante del formulario de cita en la página de tratamientos",
+      "motivo": "La conversión (1,95 %) mejora despacio; con el tráfico actual, pequeñas mejoras en el formulario tienen un impacto directo en el número de solicitudes.",
+      "prioridad": "media",
+      "plazo": "este mes"
+    },
+    {
+      "accion": "Medir cuántas solicitudes de Meta Ads acaban en cita confirmada",
+      "motivo": "Meta Ads aporta 29 solicitudes con 730 € de inversión; sin seguimiento hasta la cita no se puede saber si esa inversión es tan rentable como parece.",
+      "prioridad": "media",
+      "plazo": "este mes"
+    }
+  ],
+  "notas_para_el_responsable": "",
+  "datos_suficientes": true
+}

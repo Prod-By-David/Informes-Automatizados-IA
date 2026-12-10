@@ -1,0 +1,64 @@
+{
+  "titular": "Black Friday dispara los pedidos (+32,1 %), aunque el ticket medio baja un 4,5 %",
+  "resumen_ejecutivo": "Noviembre cierra con 1.030 pedidos y 86.520 € de ingresos, un 32,1 % y un 26,0 % más que en octubre, y por encima del objetivo de 80.000 €. La campaña de Black Friday impulsó la demanda, pero el ticket medio bajó de 88 € a 84 € (−4,5 %). La inversión publicitaria creció más que los ingresos (+32,1 % frente a +26,0 %) y el ROAS global cayó de 6,13 a 5,85. La conversión mejoró hasta el 2,5 %. El email es el canal más eficiente: aporta el 25,4 % de los pedidos sin inversión publicitaria.",
+  "hallazgos": [
+    {
+      "titulo": "Pedidos al alza en el mes de Black Friday",
+      "detalle": "Los 1.030 pedidos superan con holgura los 780 de octubre (+32,1 %) y marcan el máximo de los últimos seis meses.",
+      "tipo": "positivo",
+      "metrica": "Pedidos"
+    },
+    {
+      "titulo": "La web convierte mejor",
+      "detalle": "La tasa de conversión sube del 2,3 % al 2,5 % (+0,2 p. p.), lo que sugiere que las ofertas han animado a comprar a más visitantes y no solo han atraído más tráfico.",
+      "tipo": "positivo",
+      "metrica": "Tasa de conversión"
+    },
+    {
+      "titulo": "El ticket medio cae con los descuentos",
+      "detalle": "Baja de 88 € a 84 € (−4,5 %). Puede deberse al descuento de hasta el 30 % de la campaña; conviene vigilar que no se convierta en la nueva norma tras Black Friday.",
+      "tipo": "alerta",
+      "metrica": "Ticket medio"
+    },
+    {
+      "titulo": "La inversión crece más rápido que los ingresos",
+      "detalle": "La inversión sube un 32,1 % hasta 14.800 € y los ingresos un 26,0 %, por lo que el ROAS baja de 6,13 a 5,85 (−4,6 %): cada euro invertido rinde algo menos.",
+      "tipo": "alerta",
+      "metrica": "ROAS global"
+    },
+    {
+      "titulo": "El email rinde sin inversión publicitaria",
+      "detalle": "El email aporta 262 pedidos (25,4 % del total) sin inversión publicitaria, cerca de la búsqueda de pago (318 pedidos, 30,9 %), que concentra 7.900 € de inversión.",
+      "tipo": "positivo",
+      "metrica": "Pedidos"
+    }
+  ],
+  "recomendaciones": [
+    {
+      "accion": "Reforzar el email en diciembre con campañas de recompra",
+      "motivo": "Es el canal con mejor relación entre pedidos (262) e inversión (0 €). Segmentar a los compradores de Black Friday para recompra aprovecha esa ventaja.",
+      "prioridad": "alta",
+      "plazo": "esta semana"
+    },
+    {
+      "accion": "Fijar un importe mínimo de cesta en las próximas promociones",
+      "motivo": "Con el ticket medio en 84 € (88 € en octubre), el envío gratis o un regalo a partir de cierto importe ayudan a recuperar el ticket sin bajar más los precios.",
+      "prioridad": "alta",
+      "plazo": "este mes"
+    },
+    {
+      "accion": "Revisar el reparto de inversión entre búsqueda y social de pago",
+      "motivo": "La búsqueda de pago genera 318 pedidos con 7.900 € y la social de pago 187 con 6.900 €. Conviene comprobar si esa diferencia se mantiene fuera de campaña antes de mover presupuesto.",
+      "prioridad": "media",
+      "plazo": "este mes"
+    },
+    {
+      "accion": "Planificar el presupuesto de enero sin la demanda de Black Friday",
+      "motivo": "El ROAS ya bajó a 5,85; mantener el gasto de noviembre sin el impulso de la campaña presionaría aún más la rentabilidad.",
+      "prioridad": "media",
+      "plazo": "este mes"
+    }
+  ],
+  "notas_para_el_responsable": "El ROAS se calcula como ingresos totales entre inversión publicitaria, no solo ingresos atribuidos a anuncios; conviene aclararlo al cliente para evitar malentendidos.",
+  "datos_suficientes": true
+}

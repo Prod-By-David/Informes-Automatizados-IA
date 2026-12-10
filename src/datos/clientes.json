@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sonrisa-norte",
+    "nombre": "Clínica Dental Sonrisa Norte",
+    "sector": "Salud · Odontología",
+    "demo": true,
+    "activo": true,
+    "email_destino": "contacto@ejemplo-sonrisa-norte.invalid",
+    "datos": {
+      "periodo": { "etiqueta": "Noviembre 2026", "comparativa": "Octubre 2026", "comparativa_corta": "oct. 2026" },
+      "fuentes": "Google Analytics 4, Google Ads, Meta Ads, agenda de la clínica",
+      "kpis": [
+        { "id": "sesiones", "nombre": "Sesiones web", "valor": 8420, "anterior": 7650, "unidad": "num", "mejor": "alto" },
+        { "id": "solicitudes", "nombre": "Solicitudes de cita", "valor": 164, "anterior": 141, "unidad": "num", "mejor": "alto", "objetivo": 150 },
+        { "id": "conv", "nombre": "Tasa de conversión", "valor": 1.95, "anterior": 1.84, "unidad": "pct", "mejor": "alto" },
+        { "id": "inversion", "nombre": "Inversión publicitaria", "valor": 2350, "anterior": 2280, "unidad": "eur", "mejor": "neutral" },
+        { "id": "cpl", "nombre": "Coste por solicitud", "valor": 14.33, "anterior": 16.17, "unidad": "eur", "mejor": "bajo" },
+        { "id": "citas", "nombre": "Citas confirmadas", "valor": 98, "anterior": 79, "unidad": "num", "mejor": "alto" }
+      ],
+      "serie_mensual": { "nombre": "Solicitudes de cita", "etiquetas": ["Jun", "Jul", "Ago", "Sep", "Oct", "Nov"], "valores": [112, 118, 109, 127, 141, 164] },
+      "canales": {
+        "titulo": "Solicitudes de cita por canal",
+        "etiqueta_filas": "Canal",
+        "columnas": [
+          { "clave": "sesiones", "etiqueta": "Sesiones", "unidad": "num" },
+          { "clave": "conversiones", "etiqueta": "Solicitudes", "unidad": "num" },
+          { "clave": "inversion", "etiqueta": "Inversión", "unidad": "eur" }
+        ],
+        "columna_grafico": "conversiones",
+        "filas": [
+          { "nombre": "Búsqueda orgánica", "sesiones": 3210, "conversiones": 58, "inversion": 0 },
+          { "nombre": "Google Ads", "sesiones": 2480, "conversiones": 61, "inversion": 1620 },
+          { "nombre": "Meta Ads", "sesiones": 1390, "conversiones": 29, "inversion": 730 },
+          { "nombre": "Directo y referidos", "sesiones": 1340, "conversiones": 16, "inversion": 0 }
+        ]
+      },
+      "controles": [
+        { "tipo": "suma", "kpi": "sesiones", "columna": "sesiones", "tolerancia": 0 },
+        { "tipo": "suma", "kpi": "solicitudes", "columna": "conversiones", "tolerancia": 0 },
+        { "tipo": "suma", "kpi": "inversion", "columna": "inversion", "tolerancia": 0 },
+        { "tipo": "ratio", "kpi": "conv", "num": "solicitudes", "den": "sesiones", "factor": 100, "tolerancia": 0.01 },
+        { "tipo": "ratio", "kpi": "cpl", "num": "inversion", "den": "solicitudes", "factor": 1, "tolerancia": 0.01 }
+      ],
+      "notas_equipo": "En noviembre se activó una campaña de revisión gratuita en Google Ads y se actualizó la página de tratamientos."
+    }
+  },
+  {
+    "id": "tienda-cumbres",
+    "nombre": "Tienda Online Cumbres",
+    "sector": "Comercio electrónico · Material de montaña",
+    "demo": true,
+    "activo": true,
+    "email_destino": "marketing@ejemplo-cumbres.invalid",
+    "datos": {
+      "periodo": { "etiqueta": "Noviembre 2026", "comparativa": "Octubre 2026", "comparativa_corta": "oct. 2026" },
+      "fuentes": "Shopify, Google Analytics 4, Google Ads, Meta Ads, plataforma de email",
+      "kpis": [
+        { "id": "pedidos", "nombre": "Pedidos", "valor": 1030, "anterior": 780, "unidad": "num", "mejor": "alto" },
+        { "id": "conv", "nombre": "Tasa de conversión", "valor": 2.5, "anterior": 2.3, "unidad": "pct", "mejor": "alto" },
+        { "id": "ingresos", "nombre": "Ingresos", "valor": 86520, "anterior": 68640, "unidad": "eur", "mejor": "alto", "objetivo": 80000 },
+        { "id": "ticket", "nombre": "Ticket medio", "valor": 84, "anterior": 88, "unidad": "eur", "mejor": "alto" },
+        { "id": "inversion", "nombre": "Inversión publicitaria", "valor": 14800, "anterior": 11200, "unidad": "eur", "mejor": "neutral" },
+        { "id": "roas", "nombre": "ROAS global", "valor": 5.85, "anterior": 6.13, "unidad": "x", "mejor": "alto" }
+      ],
+      "serie_mensual": { "nombre": "Pedidos", "etiquetas": ["Jun", "Jul", "Ago", "Sep", "Oct", "Nov"], "valores": [640, 590, 610, 720, 780, 1030] },
+      "canales": {
+        "titulo": "Pedidos por canal",
+        "etiqueta_filas": "Canal",
+        "columnas": [
+          { "clave": "sesiones", "etiqueta": "Sesiones", "unidad": "num" },
+          { "clave": "pedidos", "etiqueta": "Pedidos", "unidad": "num" },
+          { "clave": "inversion", "etiqueta": "Inversión", "unidad": "eur" }
+        ],
+        "columna_grafico": "pedidos",
+        "filas": [
+          { "nombre": "Búsqueda de pago", "sesiones": 12300, "pedidos": 318, "inversion": 7900 },
+          { "nombre": "Social de pago", "sesiones": 9800, "pedidos": 187, "inversion": 6900 },
+          { "nombre": "Email", "sesiones": 6100, "pedidos": 262, "inversion": 0 },
+          { "nombre": "Orgánico", "sesiones": 9600, "pedidos": 198, "inversion": 0 },
+          { "nombre": "Directo", "sesiones": 3400, "pedidos": 65, "inversion": 0 }
+        ]
+      },
+      "controles": [
+        { "tipo": "suma", "kpi": "pedidos", "columna": "pedidos", "tolerancia": 0 },
+        { "tipo": "suma", "kpi": "inversion", "columna": "inversion", "tolerancia": 0 },
+        { "tipo": "ratio", "kpi": "conv", "num": "pedidos", "den": "col:sesiones", "factor": 100, "tolerancia": 0.01 },
+        { "tipo": "ratio", "kpi": "ticket", "num": "ingresos", "den": "pedidos", "factor": 1, "tolerancia": 0.01 },
+        { "tipo": "ratio", "kpi": "roas", "num": "ingresos", "den": "inversion", "factor": 1, "tolerancia": 0.01 }
+      ],
+      "notas_equipo": "Campaña de Black Friday del 23 al 30 de noviembre con descuentos de hasta el 30 % en calzado y mochilas. Se aumentó la inversión en búsqueda de pago y en social de pago. El ROAS global se calcula como ingresos totales entre inversión publicitaria."
+    }
+  },
+  {
+    "id": "gestoria-alcazar",
+    "nombre": "Gestoría Alcázar & Asociados",
+    "sector": "Servicios profesionales · Gestoría fiscal y laboral",
+    "demo": true,
+    "activo": true,
+    "email_destino": "direccion@ejemplo-alcazar.invalid",
+    "datos": {
+      "periodo": { "etiqueta": "Noviembre 2026", "comparativa": "Octubre 2026", "comparativa_corta": "oct. 2026" },
+      "fuentes": "CRM de la gestoría, sistema de tareas, encuestas de satisfacción, facturación",
+      "kpis": [
+        { "id": "consultas", "nombre": "Consultas recibidas", "valor": 96, "anterior": 88, "unidad": "num", "mejor": "alto" },
+        { "id": "altas", "nombre": "Altas de clientes nuevos", "valor": 21, "anterior": 17, "unidad": "num", "mejor": "alto" },
+        { "id": "respuesta", "nombre": "Tiempo medio de primera respuesta", "valor": 3.2, "anterior": 4.1, "unidad": "h", "mejor": "bajo" },
+        { "id": "csat", "nombre": "Satisfacción del cliente (CSAT)", "valor": 4.6, "anterior": 4.5, "unidad": "nota", "mejor": "alto" },
+        { "id": "mrr", "nombre": "Facturación recurrente", "valor": 18450, "anterior": 17620, "unidad": "eur", "mejor": "alto" },
+        { "id": "plazo", "nombre": "Tareas fiscales entregadas en plazo", "valor": 94, "anterior": 97, "unidad": "pct", "mejor": "alto" }
+      ],
+      "serie_mensual": { "nombre": "Altas de clientes nuevos", "etiquetas": ["Jun", "Jul", "Ago", "Sep", "Oct", "Nov"], "valores": [14, 15, 11, 16, 17, 21] },
+      "canales": {
+        "titulo": "Consultas por origen",
+        "etiqueta_filas": "Origen",
+        "columnas": [
+          { "clave": "consultas", "etiqueta": "Consultas", "unidad": "num" },
+          { "clave": "altas", "etiqueta": "Altas", "unidad": "num" }
+        ],
+        "columna_grafico": "consultas",
+        "filas": [
+          { "nombre": "Recomendaciones", "consultas": 38, "altas": 11 },
+          { "nombre": "Web y buscadores", "consultas": 27, "altas": 5 },
+          { "nombre": "Teléfono y pasantes", "consultas": 17, "altas": 3 },
+          { "nombre": "Colegios y asociaciones", "consultas": 14, "altas": 2 }
+        ]
+      },
+      "controles": [
+        { "tipo": "suma", "kpi": "consultas", "columna": "consultas", "tolerancia": 0 },
+        { "tipo": "suma", "kpi": "altas", "columna": "altas", "tolerancia": 0 }
+      ],
+      "notas_equipo": "A mediados de mes se incorporaron dos clientes con contabilidad atrasada, lo que aumentó la carga de trabajo del equipo."
+    }
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "titular": "Más clientes nuevos y respuestas más rápidas, pero los plazos fiscales bajan al 94 %",
+  "resumen_ejecutivo": "Noviembre deja 96 consultas (+9,1 %) y 21 altas de clientes nuevos (+23,5 %), el mejor dato de los últimos seis meses. El tiempo medio de primera respuesta bajó de 4,1 a 3,2 horas (−22,0 %) y la satisfacción sube a 4,6 sobre 5. La facturación recurrente creció un 4,7 % hasta 18.450 €. El punto a vigilar es el cumplimiento de plazos fiscales, que pasa del 97 % al 94 % (−3 p. p.), coincidiendo con la incorporación de dos clientes con contabilidad atrasada. Las recomendaciones siguen siendo el origen principal de consultas (39,6 %).",
+  "hallazgos": [
+    {
+      "titulo": "Mejor mes del semestre en altas de clientes",
+      "detalle": "Las 21 altas superan las 17 de octubre (+23,5 %) y son el valor más alto de los últimos seis meses.",
+      "tipo": "positivo",
+      "metrica": "Altas de clientes nuevos"
+    },
+    {
+      "titulo": "Respuestas casi una hora más rápidas",
+      "detalle": "El tiempo medio de primera respuesta baja de 4,1 a 3,2 horas (−22,0 %), es decir, 0,9 horas menos que en octubre.",
+      "tipo": "positivo",
+      "metrica": "Tiempo medio de primera respuesta"
+    },
+    {
+      "titulo": "Los plazos fiscales empeoran",
+      "detalle": "El cumplimiento baja del 97 % al 94 % (−3 p. p.). Según las notas del equipo se incorporaron dos clientes con contabilidad atrasada, lo que pudo aumentar la carga; conviene confirmarlo.",
+      "tipo": "alerta",
+      "metrica": "Tareas fiscales entregadas en plazo"
+    },
+    {
+      "titulo": "Satisfacción alta pese a la mayor carga",
+      "detalle": "La valoración sube de 4,5 a 4,6 sobre 5 (+0,1 pts) en un mes con más trabajo para el equipo.",
+      "tipo": "positivo",
+      "metrica": "Satisfacción del cliente (CSAT)"
+    },
+    {
+      "titulo": "Las recomendaciones siguen mandando",
+      "detalle": "Las recomendaciones generan el 39,6 % de las consultas, seguidas de la web (28,1 %). Los colegios y asociaciones aportan el 14,6 %.",
+      "tipo": "neutro",
+      "metrica": "Consultas recibidas"
+    }
+  ],
+  "recomendaciones": [
+    {
+      "accion": "Reforzar el control de plazos fiscales en diciembre",
+      "motivo": "El cumplimiento cayó al 94 % y el final de año suele concentrar más trabajo; un calendario de vencimientos compartido con avisos internos reduce el riesgo de retrasos.",
+      "prioridad": "alta",
+      "plazo": "esta semana"
+    },
+    {
+      "accion": "Pedir recomendaciones de forma activa a los clientes satisfechos",
+      "motivo": "Las recomendaciones ya son el primer origen de consultas (39,6 %) y la satisfacción es de 4,6 sobre 5: es un canal de bajo coste que merece potenciarse.",
+      "prioridad": "media",
+      "plazo": "este mes"
+    },
+    {
+      "accion": "Documentar qué ha reducido el tiempo de respuesta",
+      "motivo": "La bajada de 4,1 a 3,2 horas es una mejora relevante; dejar por escrito el procedimiento evita perderla si cambia la carga del equipo.",
+      "prioridad": "baja",
+      "plazo": "este mes"
+    }
+  ],
+  "notas_para_el_responsable": "La explicación de la caída de plazos se apoya solo en la nota del equipo sobre dos clientes nuevos; conviene validarla antes de enviar.",
+  "datos_suficientes": true
+}
