@@ -1,0 +1,97 @@
+[
+  {
+    "id": "F01",
+    "nombre": "Ciclo normal con 3 clientes",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "F02",
+    "nombre": "OpenAI envuelve el JSON en ```json y añade texto",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "F03",
+    "nombre": "OpenAI devuelve JSON truncado",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:aviso gestoria:PDF"
+  },
+  {
+    "id": "F04",
+    "nombre": "OpenAI inventa un KPI que no existe",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:aviso gestoria:PDF"
+  },
+  {
+    "id": "F05",
+    "nombre": "OpenAI se sale del esquema (3 recomendaciones → 1)",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:aviso gestoria:PDF"
+  },
+  {
+    "id": "F06",
+    "nombre": "OpenAI cita una cifra que no está en los datos",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "F07",
+    "nombre": "API de OpenAI caída (error 500)",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:aviso gestoria:PDF"
+  },
+  {
+    "id": "F08",
+    "nombre": "Respuesta cortada por max_tokens",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:aviso gestoria:PDF"
+  },
+  {
+    "id": "F09",
+    "nombre": "Datos de entrada incoherentes (suma de canales ≠ KPI)",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "F10",
+    "nombre": "Datos mínimos: cliente sin canales ni serie temporal",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "F11",
+    "nombre": "Intento de inyección de prompt en las notas del equipo",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "F12",
+    "nombre": "Modo «cliente»: el PDF va al email del cliente, sin avisos internos",
+    "ok": true,
+    "detalle": "sonrisa:PDF tienda:PDF gestoria:PDF"
+  },
+  {
+    "id": "M01",
+    "nombre": "HTML/JS inyectado en el texto de OpenAI queda escapado en el informe",
+    "ok": true
+  },
+  {
+    "id": "M02",
+    "nombre": "Caso extremo (8 KPI, 8 canales, textos al límite): no se pierde texto y el pie sale en cada página",
+    "ok": true,
+    "detalle": "4 págs · 4 pies · 0 textos perdidos"
+  },
+  {
+    "id": "M03",
+    "nombre": "Caso extremo con fuente de reserva (sin Inter): no se pierde texto y el pie sale en cada página",
+    "ok": true,
+    "detalle": "4 págs · 4 pies · 0 textos perdidos"
+  },
+  {
+    "id": "M04",
+    "nombre": "Los 3 clientes con fuente de reserva: ≤ 4 páginas, sin pérdida de texto",
+    "ok": true,
+    "detalle": "sonrisa:3p tienda:3p gestoria:3p"
+  }
+]

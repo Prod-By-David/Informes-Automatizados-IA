@@ -1,0 +1,33 @@
+[
+  {
+    "cliente": "sonrisa-norte",
+    "ok": true,
+    "origen": "muestra",
+    "avisos_datos": [],
+    "avisos_ia": [],
+    "notas": [],
+    "ms": 236
+  },
+  {
+    "cliente": "tienda-cumbres",
+    "ok": true,
+    "origen": "muestra",
+    "avisos_datos": [],
+    "avisos_ia": [],
+    "notas": [
+      "El ROAS se calcula como ingresos totales entre inversión publicitaria, no solo ingresos atribuidos a anuncios; conviene aclararlo al cliente para evitar malentendidos."
+    ],
+    "ms": 156
+  },
+  {
+    "cliente": "gestoria-alcazar",
+    "ok": true,
+    "origen": "muestra",
+    "avisos_datos": [],
+    "avisos_ia": [],
+    "notas": [
+      "La explicación de la caída de plazos se apoya solo en la nota del equipo sobre dos clientes nuevos; conviene validarla antes de enviar."
+    ],
+    "ms": 125
+  }
+]
