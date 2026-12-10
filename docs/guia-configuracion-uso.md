@@ -29,7 +29,7 @@ Dos decisiones de diseño que conviene conocer:
 | **n8n** (autoalojado) | Orquesta todo el flujo | Ver la sección 8 sobre licencia |
 | **Gotenberg 8** (contenedor) | Convierte el HTML en PDF | Debe ser accesible desde n8n |
 | **Credencial OpenAI** (ya creada en n8n) | Llamar a OpenAI | Tipo *OpenAI*, con tu API Key; se factura por uso, aparte de cualquier suscripción a ChatGPT |
-| **Credencial SMTP de Brevo** (ya creada en n8n: `BREVO HORECARENTABLE`) | Enviar los emails | Relay SMTP de Brevo: `smtp-relay.brevo.com`, puerto 587 (STARTTLS), usuario `a04c76001@smtp-brevo.com` |
+| **Credencial SMTP de Brevo** (ya creada en n8n: `BREVO HORECARENTABLE`) | Enviar los emails | Relay SMTP de Brevo: `smtp-relay.brevo.com`, puerto 587 (STARTTLS), usuario [tu usuario SMTP de Brevo] |
 | **Datos de cada cliente** | Alimentar los informes | Hojas de cálculo, analítica, CRM o API |
 
 ## 3. Puesta en marcha (una sola vez)
@@ -59,7 +59,7 @@ Con ambos servicios en el mismo `docker-compose`, n8n alcanza Gotenberg en `http
 
 **Paso 3 · Comprueba las credenciales (ya existen, no hay que crearlas).**
 - **OpenAI**: en n8n, *Credentials* → abre la credencial **OpenAI** y pulsa *Test connection*. Debe decir que la conexión funciona. La clave **no** se escribe en el flujo ni en ningún archivo: vive cifrada en n8n.
-- **Brevo**: abre la credencial **BREVO HORECARENTABLE** (tipo *SMTP*) y comprueba: *Host* `smtp-relay.brevo.com`, *Port* `587`, *SSL/TLS* desactivado (el puerto 587 negocia STARTTLS; activar SSL/TLS en ese puerto rompe la conexión), *User* `a04c76001@smtp-brevo.com` y la clave SMTP de Brevo (no es la API key de Brevo; es la clave SMTP de *Settings → SMTP & API → SMTP* en Brevo). Pulsa *Test connection*.
+- **Brevo**: abre la credencial **BREVO HORECARENTABLE** (tipo *SMTP*) y comprueba: *Host* `smtp-relay.brevo.com`, *Port* `587`, *SSL/TLS* desactivado (el puerto 587 negocia STARTTLS; activar SSL/TLS en ese puerto rompe la conexión), *User* [tu usuario SMTP de Brevo] y la clave SMTP de Brevo (no es la API key de Brevo; es la clave SMTP de *Settings → SMTP & API → SMTP* en Brevo). Pulsa *Test connection*.
 - **Remitente verificado en Brevo**: el `remitente` del flujo debe ser un remitente verificado en Brevo (*Settings → Senders & IP*). Brevo rechaza los envíos desde remitentes no verificados, así que antes de la primera ejecución cambia `remitente` en el nodo **Clientes activos** por tu remitente verificado (por ejemplo, `informes@tudominio.com`). El valor actual, `informes@ejemplo-agencia.invalid`, es solo un marcador de ejemplo y **no enviará nada**.
 
 **Paso 4 · Asígnalas.** Abre estos nodos y selecciona la credencial que ya existe: en **OpenAI: analizar y redactar** selecciona **OpenAI**; en **Entregar informe por email**, **Avisar al responsable** y **Avisar por email** (flujo de alertas) selecciona **BREVO HORECARENTABLE**. En *Settings* del flujo principal, elige como *Error workflow* el flujo «Alerta de errores — Informes IA».
