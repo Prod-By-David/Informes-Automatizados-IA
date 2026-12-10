@@ -1,0 +1,10 @@
+# Dependencias y temporales
+node_modules/
+*.zip
+.DS_Store
+
+# Salidas de pruebas (se regeneran con los scripts)
+salida/pruebas/
+salida/simulacion_flujo/
+salida/img_src/
+salida/pdf_fuente_reserva/

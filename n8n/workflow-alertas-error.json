@@ -1,0 +1,59 @@
+{
+  "name": "Alerta de errores — Informes IA",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "err-01",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "informes@ejemplo-agencia.invalid",
+        "toEmail": "responsable@ejemplo-agencia.invalid",
+        "subject": "=⚠️ Fallo en n8n: {{ $json.workflow.name }}",
+        "emailFormat": "html",
+        "html": "=<p>El flujo <b>{{ $json.workflow.name }}</b> ha fallado en el nodo <b>{{ $json.execution.lastNodeExecuted }}</b>.</p><p>{{ $json.execution.error.message }}</p><p><a href=\"{{ $json.execution.url }}\">Ver ejecución</a></p>",
+        "options": {}
+      },
+      "id": "err-02",
+      "name": "Avisar por email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        240,
+        0
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "BREVO HORECARENTABLE"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Avisar por email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Madrid"
+  },
+  "pinData": {}
+}
